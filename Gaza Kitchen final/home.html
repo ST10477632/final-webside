@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- SEO META TAGS -->
+<meta name="description" content="Gaza Kitchen – Authentic Palestinian meals, events, specials, and great family dining." />
+<meta name="keywords" content="Gaza Kitchen, Gaza food, restaurant, Middle Eastern food, specials, events" />
+<meta name="author" content="Gaza Kitchen" />
+
+<title>Home | Gaza Kitchen</title>
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="3styleh.css" />
+
+<link rel="icon" href="images/logo.jfif" type="image/x-icon">
+</head>
+
+<body>
+<!-- Navigation Bar -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">
+<img src="images/logo.jfif" alt="Gaza Kitchen Logo" />
+</div>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+<h1 class="welcome-text">WELCOME TO GAZA KITCHEN</h1>
+        
+
+<!-- Main Image -->
+<div class="main-image">
+<img src="images/outside.jpg" alt="Outside view of Gaza Kitchen" onclick="openLightbox('images/outside.jpg','Restaurant Outside View')" />
+</div>
+
+<!-- TODAY’S SPECIALS -->
+<section class="specials">
+<h2>Today’s Specials</h2>
+
+<div class="specials-grid">
+<div class="special-item" onclick="openLightbox('images/meal1.jfif','Beef Stew & Pap')">
+<img src="images/meal1.jfif" alt="Beef Stew & Pap" />
+<h3>Beef Stew & Pap</h3>
+<p class="price">R90</p>
+</div>
+
+<div class="special-item" onclick="openLightbox('images/drink1.jfif','Coffee & Cakes Combo')">
+<img src="images/drink1.jfif" alt="Coffee & Cakes Combo" />
+<h3>Coffee & Cakes Combo</h3>
+<p class="price">R29.99</p>
+</div>
+</div>
+
+<p class="menu-link"><a href="menu.html">View Full Menu</a></p>
+</section>
+
+<!-- EVENTS -->
+<section class="events">
+<h2>Upcoming Events</h2>
+<p>🎤 Live Jazz Night – Every Friday at 7 PM</p>
+<p>🍽️ Family Combo Specials – Weekends</p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+<h2>What Our Customers Say</h2>
+
+<figure class="testimonial">
+<blockquote>"The food was amazing and the service even better. Felt right at home!"</blockquote>
+<figcaption>– Sarah M.</figcaption>
+</figure>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+<h2>Stay Updated</h2>
+
+<form id="newsletterForm">
+<input type="email" name="email" placeholder="Enter your email" required />
+<button type="submit">Subscribe</button>
+</form>
+
+<p id="newsletterMsg"></p>
+</section>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+<span class="close-btn" onclick="closeLightbox()">×</span>
+
+<button class="prev-btn" onclick="changeImage(-1)">&#10094;</button>
+
+<div class="lightbox-content">
+<img id="lightbox-img" src="" alt="Lightbox Image" />
+<p id="lightbox-caption" class="lightbox-caption"></p>
+</div>
+
+<button class="next-btn" onclick="changeImage(1)">&#10095;</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>&copy; 2025 Gaza Kitchen — "Home Away From Home"</p>
+<p id="datetime"></p>
+
+ <p>
+ Follow us:
+<a href="https://m.facebook.com/61577787392449/mentions/" target="_blank">Facebook</a>
+</p>
+</footer>
+
+<script src="3scripth.js"></script>
+</body>
+</html>
+

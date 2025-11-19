@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<title>Gallery | Gaza Kitchen Photos, Events, and Food</title>
+<meta name="description" content="View the Gaza Kitchen photo gallery featuring traditional food, restaurant ambiance, and special events.">
+<meta name="keywords" content="Gaza Kitchen photos, food gallery, restaurant ambiance, event images, South African cuisine visuals">
+
+<link rel="stylesheet" href="styleg.css"> 
+</head>
+<body>
+
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">
+<img src="images/logo.jfif" alt="Gaza Kitchen Restaurant Logo">
+</div>
+<div class="menu-toggle" id="menuToggle">☰</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+<li class="active"><a class="active" href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="main-content">
+<h1 class="page-title">Gaza Kitchen Photo Gallery</h1>
+        
+
+<div class="gallery">
+<div class="gallery-item" onclick="openLightbox(0)">
+<img src="images/break1.jfif" alt="Traditional Xigaza Morning Breakfast">
+</div>
+<div class="gallery-item" onclick="openLightbox(1)">
+<img src="images/break2.jfif" alt="Homemade Vetkoek and Mince">
+</div>
+<div class="gallery-item" onclick="openLightbox(2)">
+<img src="images/drink1.jfif" alt="Black Coffee and Ouma Rusks">
+</div>
+<div class="gallery-item" onclick="openLightbox(3)">
+<img src="images/drink2.jfif" alt="Chilled Coke 330ml Can">
+</div>
+<div class="gallery-item" onclick="openLightbox(4)">
+<img src="images/meal1.jfif" alt="Hearty Beef Stew with Pap">
+</div>
+<div class="gallery-item" onclick="openLightbox(5)">
+<img src="images/meal2.jfif" alt="Traditional Mogodu and Pap dish">
+</div>
+<div class="gallery-item" onclick="openLightbox(6)">
+<img src="images/meal3.jfif" alt="Succulent Steak meal with sides">
+</div>
+<div class="gallery-item" onclick="openLightbox(7)">
+<img src="images/meal7.jfif" alt="Chicken Dust grilled whole chicken">
+</div>
+<div class="gallery-item" onclick="openLightbox(8)">
+<img src="images/drink6.jfif" alt="Rhodes Juice bottle">
+</div>
+</div>
+</main>
+
+<div class="lightbox" id="lightbox">
+<span class="close-btn" onclick="closeLightbox()">&times;</span> 
+<button class="prev-btn" onclick="changeImage(-1)">&#10094;</button> 
+
+<div class="lightbox-content">
+<img id="lightbox-img" src="" alt="Gallery Image">
+<div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+        
+<button class="next-btn" onclick="changeImage(1)">&#10095;</button> 
+</div>
+
+<footer>
+<div class="footer-content">
+<p>&copy; 2025 Gaza Kitchen — "Home Away From Home". All rights reserved.</p>
+<p id="datetime"></p> 
+<p>Follow us: 
+<a href="https://m.facebook.com/61577787392449/mentions/" target="_blank">
+Facebook
+</a>
+</p>
+</div>
+</footer>
+<script src="scripg.js"></script> 
+</body>
+</html>

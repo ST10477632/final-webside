@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- SEO META TAGS -->
+<title>About Us | Gaza Kitchen</title>
+<meta name="description" content="Learn about Gaza Kitchen — our story, mission, chef, team, and commitment to cultural food traditions." />
+<meta name="keywords" content="Gaza Kitchen, About Gaza Kitchen, Palestinian food, restaurant story, chef, mission" />
+<meta name="author" content="Gaza Kitchen">
+
+<link rel="stylesheet" href="3stylea.css" />
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">
+<img src="images/logo.jfif" alt="Gaza Kitchen Logo">
+</div>
+
+<div class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html" class="active">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+
+<!-- Main Content -->
+<main>
+<h1 class="page-title">About Gaza Kitchen</h1>
+
+<!-- OUR STORY -->
+<section class="story section-box">
+<h2>Our Story</h2>
+<p>
+Gaza Kitchen was founded with a simple vision: to bring people together over food that feels like home. 
+Our motto, <strong><em>"Home Away From Home"</em></strong>, reflects our dedication to creating warm, 
+welcoming meals inspired by tradition and prepared with love.
+</p>
+</section>
+
+<!-- CHEF -->
+<section class="chef section-box">
+<h2>Meet Our Chef</h2>
+<p>
+Chef Philani brings <strong>3 months of valuable experience</strong> as a former Head Chef in a five-star hotel. 
+His passion for blending authentic flavors and traditional cooking techniques makes every dish a celebration of culture.
+</p>
+
+<img src="images/chef.jfif" alt="Chef Philani preparing a dish" class="about-image" onclick="openLightbox('images/chef.jfif', 'Chef Philani')">
+</section>
+
+<!-- VIDEO -->
+<section class="video-tour section-box">
+<h2>Inside Gaza Kitchen</h2>
+<video class="restaurant-video" controls>
+<source src="images/gazavideo.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</section>
+
+<!-- MISSION -->
+<section class="mission section-box">
+<h2>Our Mission</h2>
+<p>
+We believe food is more than just nourishment — it is connection. 
+We use fresh, locally sourced ingredients and prepare every meal with care, 
+ensuring that each plate carries the warmth of family tradition.
+</p>
+</section>
+
+<!-- SIGNATURE DISHES -->
+<section class="signature-dishes section-box">
+<h2>Signature Dishes</h2>
+<p>
+Our guests love our <strong>spiced lamb curry</strong>, <strong>slow-cooked stews</strong>, 
+and freshly baked <strong>homemade flatbreads</strong>. 
+Each dish blends traditional flavors with a modern twist for an unforgettable dining experience.
+</p>
+</section>
+
+<!-- TEAM -->
+<section class="team section-box">
+<h2>Our Team</h2>
+<p>
+Behind every meal is a passionate team of chefs, servers, and staff dedicated to making your visit memorable. 
+We treat every guest like family and work together to create a warm, inviting atmosphere.
+</p>
+
+<img src="images/crew.jpg" alt="Gaza Kitchen team photo" class="about-image" onclick="openLightbox('images/crew.jpg', 'Gaza Kitchen Team')">
+</section>
+
+<!-- COMMUNITY -->
+<section class="community section-box">
+<h2>Community & Culture</h2>
+<p>
+We proudly support local farmers and celebrate cultural traditions through food. 
+Gaza Kitchen isn’t just a restaurant — it’s a place for community, comfort, and connection.
+</p>
+</section>
+</main>
+
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+<span class="close-btn" onclick="closeLightbox()">×</span>
+
+<button class="prev-btn" onclick="changeImage(-1)">&#10094;</button>
+
+<div class="lightbox-content">
+<img id="lightbox-img" src="" alt="Lightbox image">
+<p id="lightbox-caption" class="lightbox-caption"></p>
+</div>
+
+<button class="next-btn" onclick="changeImage(1)">&#10095;</button>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+<div class="footer-content">
+<p>&copy; 2025 Gaza Kitchen — "Home Away From Home". All rights reserved.</p>
+<p id="datetime"></p>
+
+<p>
+Follow us:
+<a href="https://m.facebook.com/61577787392449/mentions/" target="_blank" rel="noopener">Facebook</a>
+</p>
+</div>
+</footer>
+
+<script src="3scripta.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | Gaza Kitchen</title>
+<meta name="description" content="Contact Gaza Kitchen for general enquiries, feedback, or media requests. Find our location and operating hours.">
+<meta name="keywords" content="Gaza Kitchen contact, restaurant address, phone number, operating hours, general message">
+
+<link rel="stylesheet" href="3stylec.css" />
+
+</head>
+
+<body>
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">
+<img src="images/logo.jfif" alt="Gaza Kitchen Restaurant Logo">
+</div>
+<div class="menu-toggle" id="menuToggle">☰</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a class="active" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="contact-page">
+<h1 class="page-title">Contact Gaza Kitchen</h1>
+        
+<section class="info-section">
+<div class="contact-info">
+<h2>Our Details</h2>
+<p><strong>Address:</strong> Jan de Necker Dr, Devland, Soweto, 1811, South Africa</p>
+<p><strong>Phone:</strong> <a href="tel:+27722292042">072 229 2042</a></p>
+<p><strong>Email:</strong> <a href="mailto:georgekinsman2@gmail.com">georgekinsman2@gmail.com</a></p>
+                
+<h2>Operating Hours</h2>
+<p><strong>Monday - Friday:</strong> 9:00 AM – 9:00 PM</p>
+<p><strong>Saturday:</strong> 10:00 AM – 10:00 PM</p>
+<p><strong>Sunday:</strong> 10:00 AM – 8:00 PM</p>
+</div>
+
+<form id="contactForm" class="form-box" action="submit_form.php" method="POST">
+<h2>Send Us a Message</h2>
+<div class="form-group">
+<label for="contactName">Your Name:</label>
+<input type="text" id="contactName" name="contactName" placeholder="Your Name" required>
+<div class="error-message" id="contactName-error"></div>
+</div>
+
+<div class="form-group">
+<label for="contactEmail">Your Email:</label>
+<input type="email" id="contactEmail" name="contactEmail" placeholder="Your Email" required>
+<div class="error-message" id="contactEmail-error"></div>
+</div>
+
+<div class="form-group">
+<label for="messageType">Type of Message:</label>
+<select id="messageType" name="messageType" required>
+<option value="" disabled selected>Select an option</option>
+<option value="general">General Enquiry</option>
+<option value="feedback">Feedback/Suggestion</option>
+<option value="media">Media/Press</option>
+<option value="other">Other</option>
+</select>
+<div class="error-message" id="messageType-error"></div>
+</div>
+                
+<div class="form-group">
+<label for="fullMessage">Your Message:</label>
+<textarea id="fullMessage" name="fullMessage" rows="5" placeholder="Type your full message here..." required></textarea>
+<div class="error-message" id="fullMessage-error"></div>
+</div>
+
+<button type="submit" class="submit-btn">
+Send Message
+</button>
+<div id="form-submission-message" class="submission-message"></div>
+</form>
+</section>
+
+<section class="map-section section-box">
+<h2>Find Us on the Map</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d3577.1065867613706!2d27.930307542830548!3d-26.290644469747072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d-26.2815637!2d27.9321958!4m5!1s0x1e9509a60c46f9c9%3A0x20332cd989356b99!2sand%2C%20Cnr%20Jan%20De%20Necker%20Dr%2C%20Parkway%20Dr%2C%20Freedom%20park%2C%201811%2C%20South%20Africa!3m2!1d-26.290668!2d27.9328865!5e0!3m2!1sen!2sie!4v1755519029871!5m2!1sen!2sie" 
+allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</main>
+    
+<footer>
+<div class="footer-content">
+<p>&copy; 2025 GAZA KITCHEN "Home Away From Home". All rights reserved.</p>
+<p id="datetime"></p>
+<p>
+Follow us:
+<a href="https://m.facebook.com/61577787392449/mentions/" target="_blank">Facebook</a>
+</p>
+</div>
+</footer>
+
+<script src="3scriptc.js"></script>
+</body>
+</html>

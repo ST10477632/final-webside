@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book a Table | Gaza Kitchen Reservations</title>
+<meta name="description" content="Make an enquiry to reserve a table at Gaza Kitchen. Select your date, time, and number of guests.">
+<meta name="keywords" content="Gaza Kitchen booking, reservation form, book table, enquiry, dining time">
+
+<link rel="stylesheet" href="3styler.css" />
+</head>
+
+<body>
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">
+<img src="images/logo.jfif" alt="Gaza Kitchen Restaurant Logo">
+</div>
+<div class="menu-toggle" id="menuToggle">☰</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a class="active" href="reservations.html">Reservations</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="reservation-page">
+<h1 class="page-title">Reserve a Table</h1>
+
+<form id="reservationForm" class="form-box">
+<div ="form-group">
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" 
+required minlength="3" maxlength="100">
+<div class="error-message" id="name-error"></div>
+</div>
+
+<div class="form-group">
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" placeholder="e.g., user@example.com" required>
+<div class="error-message" id="email-error"></div>
+</div>
+
+<div class="form-group">
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" placeholder="e.g., 0721234567" 
+required pattern="[0-9]{10}">
+<div class="error-message" id="phone-error"></div>
+</div>
+
+<div class="form-group form-row">
+<div class="form-sub-group">
+<label for="date">Date:</label>
+<input type="date" id="date" name="date" required>
+<div class="error-message" id="date-error"></div>
+</div>
+
+<div class="form-sub-group">
+<label for="time">Time:</label>
+<input type="time" id="time" name="time" required>
+<div class="error-message" id="time-error"></div>
+</div>
+</div>
+
+<div class="form-group">
+<label for="guests">Number of Guests:</label>
+<input type="number" id="guests" name="guests" min="1" max="20" placeholder="Max 20 guests" required>
+<div class="error-message" id="guests-error"></div>
+</div>
+
+<div class="form-group">
+<label for="request">Special Requests (optional):</label>
+<textarea id="request" name="request" rows="3" placeholder="Dietary needs, birthday, etc."></textarea>
+</div>
+	
+<button type="submit" class="submit-btn">
+Submit Reservation Enquiry
+</button>
+            
+<div id="form-submission-message" class="submission-message"></div>
+</form>
+</main>
+    
+<footer>
+<div class="footer-content">
+<p>&copy; 2025 GAZA KITCHEN "Home Away From Home". All rights reserved.</p>
+<p id="datetime"></p>
+<p>
+                Follow us:
+<a href="https://m.facebook.com/61577787392449/mentions/" target="_blank">Facebook</a>
+</p>
+</div>
+</footer>
+
+<script src="3scriptr.js"></script>
+</body>
+</html>
